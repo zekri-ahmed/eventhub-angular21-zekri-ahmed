@@ -1,0 +1,8 @@
+<a routerLink="/events">Return to catalog</a>
+@if (selectedActivity(); as item) {
+  <h2>{{ item.title }}</h2>
+  <div class="detail-layout">
+    <img [src]="item.imageUrl" [alt]="item.title" width="240" height="280">
+    <div><dl><dt>Category</dt><dd>{{ item.category }}</dd><dt>Date</dt><dd>{{ item.date | date:'fullDate' }}</dd><dt>Location</dt><dd>{{ item.place }}</dd><dt>Price</dt><dd>{{ item.price | currency:'EUR' }}</dd></dl><p>{{ item.description }}</p></div>
+  </div>
+} @else { <h2>Event not found</h2><p>The requested activity does not exist.</p> }

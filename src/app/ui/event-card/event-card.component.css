@@ -1,0 +1,13 @@
+:host { display: block; min-width: 0; }
+article { display: flex; border: 1px solid #dcd3e2; background: white; height: 100%; }
+img { width: 115px; min-width: 115px; object-fit: cover; height: auto; }
+.information { padding: 20px 16px; flex: 1; min-width: 0; }
+.category { font-size: 10px; letter-spacing: 1px; color: #806392; }
+h3 { font-size: 17px; margin: 10px 0 13px; font-weight: 600; }
+p { font-size: 13px; margin: 7px 0; color: #77707d; }
+.price { color: #4d3565; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 18px; }
+a { font-size: 12px; }
+button { background: white; border: 1px solid #c8b8d4; padding: 6px 8px; font-size: 11px; color: #61447b; }
+button.chosen { background: #61447b; color: white; border-color: #61447b; }
+@media(max-width: 420px) { img { width: 88px; min-width: 88px; } .information { padding: 17px 12px; } h3 { font-size: 16px; } }

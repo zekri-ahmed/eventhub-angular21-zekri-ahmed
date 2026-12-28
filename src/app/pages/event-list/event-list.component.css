@@ -1,0 +1,10 @@
+h2 { font-size: 27px; margin: 0 0 10px; font-weight: 600; }
+.page-description { font-size: 14px; color: #77707d; margin: 0 0 28px; }
+.controls { border-block: 1px solid #ded6e4; padding: 15px 0; margin-bottom: 24px; display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+label { margin-right: 12px; font-size: 13px; }
+select { padding: 7px 25px 7px 9px; background: white; border: 1px solid #cabed3; color: #4d3565; }
+.favorite-total { font-size: 13px; margin: 0; white-space: nowrap; }
+.catalog-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.empty { color: #77707d; }
+@media(max-width: 1120px) { .catalog-grid { grid-template-columns: 1fr; } }
+@media(max-width: 420px) { .controls { flex-wrap: wrap; } }
