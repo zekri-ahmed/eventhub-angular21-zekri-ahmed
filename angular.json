@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "eventhub-purple": {
+    "eventhub": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -25,7 +25,9 @@
                 "input": "public"
               }
             ],
-            "styles": ["src/styles.css"]
+            "styles": [
+              "src/styles.css"
+            ]
           },
           "configurations": {
             "production": {
@@ -55,10 +57,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "eventhub-purple:build:production"
+              "buildTarget": "eventhub:build:production"
             },
             "development": {
-              "buildTarget": "eventhub-purple:build:development"
+              "buildTarget": "eventhub:build:development"
             }
           },
           "defaultConfiguration": "development"

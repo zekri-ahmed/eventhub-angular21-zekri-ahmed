@@ -15,7 +15,7 @@ npm ci
 npm start -- --port 4318
 ```
 
-Open http://localhost:4318. Run `npm run build` to generate the production version in `dist/eventhub-purple/browser`.
+Open http://localhost:4318. Run `npm run build` to generate the production version in `dist/eventhub/browser`.
 
 ## Files and components
 
