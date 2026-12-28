@@ -1,11 +1,30 @@
 <h2>Activity catalog</h2>
 <p class="page-description">Browse the association's activities for March.</p>
 <div class="controls">
-  <div><label for="activity-category">Category</label><select id="activity-category" [value]="category()" (change)="category.set($any($event.target).value)">@for (item of categories; track item) { <option [value]="item">{{ item }}</option> }</select></div>
-  <p class="favorite-total">Favorites: <strong>{{ totalFavorites() }}</strong></p>
+  <div>
+    <label for="activity-category">Category</label
+    ><select
+      id="activity-category"
+      [value]="category()"
+      (change)="category.set($any($event.target).value)"
+    >
+      @for (item of categories; track item) {
+        <option [value]="item">{{ item }}</option>
+      }
+    </select>
+  </div>
+  <p class="favorite-total">
+    Favorites: <strong>{{ totalFavorites() }}</strong>
+  </p>
 </div>
 <div class="catalog-grid">
   @for (item of displayedActivities(); track item.id) {
-    <app-event-card [activity]="item" [chosen]="favorites().includes(item.id)" (selectionChange)="changeFavorite($event)" />
-  } @empty { <p class="empty">No events available</p> }
+    <app-event-card
+      [activity]="item"
+      [chosen]="favorites().includes(item.id)"
+      (selectionChange)="changeFavorite($event)"
+    />
+  } @empty {
+    <p class="empty">No events available</p>
+  }
 </div>

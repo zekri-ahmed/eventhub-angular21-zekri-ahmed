@@ -7,6 +7,11 @@ export const routes: Routes = [
   { path: '', redirectTo: 'events', pathMatch: 'full' },
   { path: 'events', component: EventListComponent, title: 'Event catalog' },
   { path: 'events/:id', component: EventDetailsComponent, title: 'Activity details' },
-  { path: 'about', loadComponent: () => import('./pages/about/about.component').then(page => page.AboutComponent), title: 'About EventHub' },
-  { path: '**', component: NotFoundComponent, title: 'Page not found' }
+  {
+    path: 'about',
+    loadComponent: () =>
+      import('./pages/about/about.component').then((page) => page.AboutComponent),
+    title: 'About EventHub',
+  },
+  { path: '**', component: NotFoundComponent, title: 'Page not found' },
 ];

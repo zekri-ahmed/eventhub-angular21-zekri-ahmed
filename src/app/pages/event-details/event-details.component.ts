@@ -7,9 +7,9 @@ import { ACTIVITIES } from '../../data/activity-data';
   selector: 'app-event-details',
   imports: [DatePipe, CurrencyPipe, RouterLink],
   templateUrl: './event-details.component.html',
-  styleUrl: './event-details.component.css'
+  styleUrl: './event-details.component.css',
 })
 export class EventDetailsComponent {
   id = input.required<string>();
-  selectedActivity = computed(() => ACTIVITIES.find(item => String(item.id) === this.id()));
+  selectedActivity = computed(() => ACTIVITIES.find((item) => String(item.id) === this.id()));
 }

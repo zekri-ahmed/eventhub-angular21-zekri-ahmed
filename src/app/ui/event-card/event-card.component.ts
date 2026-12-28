@@ -7,7 +7,7 @@ import { Activity } from '../../models/activity.model';
   selector: 'app-event-card',
   imports: [CurrencyPipe, DatePipe, UpperCasePipe, RouterLink],
   templateUrl: './event-card.component.html',
-  styleUrl: './event-card.component.css'
+  styleUrl: './event-card.component.css',
 })
 export class EventCardComponent {
   activity = input.required<Activity>();

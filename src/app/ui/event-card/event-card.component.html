@@ -1,13 +1,30 @@
 <article>
-  <img [src]="activity().imageUrl" [alt]="activity().title" width="240" height="280">
+  <img [src]="activity().imageUrl" [alt]="activity().title" width="240" height="280" />
   <div class="information">
     <span class="category">{{ activity().category | uppercase }}</span>
     <h3>{{ activity().title }}</h3>
-    <p>{{ activity().date | date:'mediumDate' }}</p>
-    <p class="price">@if (activity().price === 0) { Free entry } @else { {{ activity().price | currency:'EUR' }} }</p>
+    <p>{{ activity().date | date: 'mediumDate' }}</p>
+    <p class="price">
+      @if (activity().price === 0) {
+        Free entry
+      } @else {
+        {{ activity().price | currency: 'EUR' }}
+      }
+    </p>
     <div class="actions">
       <a [routerLink]="['/events', activity().id]">View details</a>
-      <button [class.chosen]="chosen()" [attr.aria-pressed]="chosen()" [attr.aria-label]="(chosen() ? 'Remove favorite: ' : 'Add favorite: ') + activity().title" (click)="selectionChange.emit(activity().id)">@if (chosen()) { Remove favorite } @else { Add favorite }</button>
+      <button
+        [class.chosen]="chosen()"
+        [attr.aria-pressed]="chosen()"
+        [attr.aria-label]="(chosen() ? 'Remove favorite: ' : 'Add favorite: ') + activity().title"
+        (click)="selectionChange.emit(activity().id)"
+      >
+        @if (chosen()) {
+          Remove favorite
+        } @else {
+          Add favorite
+        }
+      </button>
     </div>
   </div>
 </article>
