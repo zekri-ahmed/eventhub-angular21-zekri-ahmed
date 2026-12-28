@@ -67,13 +67,6 @@ No API, database or login is needed. Favorites are stored only while the catalog
 
 ## Personal repository
 
-This folder is a separate local Git repository with three development commits. Before publishing, set the correct student's name and email, personalize the project name if required, and create an empty personal repository:
+This project is published in Ahmed Zekri's public GitHub repository: https://github.com/zekri-ahmed/eventhub-angular21-zekri-ahmed. The repository contains the development history and is accessible to the instructor.
 
-```sh
-git config user.name "STUDENT_NAME"
-git config user.email "STUDENT_EMAIL"
-git remote add origin REPOSITORY_URL
-git push -u origin main
-```
-
-The `.gitignore` excludes dependencies and generated build output. Ensure the instructor can access the repository.
+The .gitignore excludes dependencies and generated build output.
